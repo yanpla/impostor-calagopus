@@ -1,0 +1,23 @@
+[package]
+name = "dev_yanpla_impostor"
+description = "Manage Impostor (Among Us) game servers from the Calagopus panel - live games, players, bans and broadcasts."
+authors = ["yanpla"]
+version = "1.0.0"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+wings-api = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+axum = { workspace = true }
+uuid = { workspace = true }
+anyhow = { workspace = true }
+garde = { workspace = true }
+compact_str = { workspace = true }
+indexmap = { workspace = true }
